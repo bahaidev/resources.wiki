@@ -8,7 +8,7 @@ Here is a listing of Bahá'í-inspired repositories. Feel free to add others you
 - [Organization page for the U.S. Bahá’í Office of Web Development](https://github.com/brettz9/bahai.github.io)
 
 ### Groups
-- [textbrowser](https://github.com/bahaidev/textbrowser) - Multilinear text browser; foundational generic code for https://bitbucket.org/brettz9/bahaiwritings
+- See https://github.com/bahaidev/
 
 ### Individuals
 - [badi-cal](https://github.com/bchurchill/badi-cal) - Conversion between Bahá'í and Gregorian calendar dates
